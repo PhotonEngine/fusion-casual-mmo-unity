@@ -2,27 +2,24 @@
 
 # Fusion Casual MMO for Unity
 
-*An official Photon Fusion sample from the [Photon Engine](https://www.photonengine.com) team.*
+*An official Photon Fusion sample by the [Photon Engine](https://www.photonengine.com) team.*
 
-A casual online RPG built with Fusion 2. Play as a knight, fight your way through orcs from the town to the dungeon, level up along the way and hunt for three hidden Golden Chests.
+Fusion Casual MMO is a small online RPG made with Fusion 2. You play as a knight, fight orcs on your way from the town to the dungeon and level up as you go. If you want a goal, three Golden Chests are hidden somewhere in the world.
 
-Under the hood it's a **Shared Authority** game built for scale: 200+ players share a session, portals carry them to other sessions with their progress intact, and enemy AI is spread across the nearest players. An optional server plugin validates damage, movement and spawning on the server.
+The game uses Fusion's **Shared Authority** topology and supports more than 200 players in one session. Portals move players to other sessions and keep their progress. The players closest to an enemy run its AI, which spreads the work across the session. There is also an optional server plugin that checks damage, movement and spawning on the server.
 
-<p>
-  <img src="https://doc.photonengine.com/docs/img/fusion/v2/game-samples/casual-mmo/overview.jpg" alt="Gameplay" width="49%">
-  <img src="https://doc.photonengine.com/docs/img/fusion/v2/game-samples/casual-mmo/golden-chest.jpg" alt="Golden Chest" width="49%">
-</p>
+<img src="https://doc.photonengine.com/docs/img/fusion/v2/game-samples/casual-mmo/overview.jpg" alt="Gameplay in the town, wasteland, dungeon and woods" width="100%">
 
 ## Documentation
 
-Everything else lives in the [Fusion Casual MMO documentation](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/overview):
+The full guide is in the [Fusion Casual MMO documentation](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/overview):
 
-- [Download](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/download): the Unity project, requirements and supported platforms
-- [Getting Started](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/getting-started): project setup, controls and testing multiplayer
-- [Architecture](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/architecture): project structure and a code walkthrough of the main systems, including portals and distributed enemy authority
-- [Debugging and Testing](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/debugging-testing): state machine and enemy AI debugging, player AI and batch mode bots for large scale tests
-- [Server Plugin](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/server-plugin): getting, installing and running the plugin, and a walkthrough of its server-side checks
+- [Download](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/download): requirements, supported platforms and where to get the project
+- [Getting Started](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/getting-started): setting up the project, controls and testing multiplayer
+- [Architecture](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/architecture): how the project is organized and how the main systems work, including portals and distributed enemy authority
+- [Debugging and Testing](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/debugging-testing): debugging the state machines and enemy AI, and running player AI and batch mode bots to test with many players
+- [Server Plugin](https://doc.photonengine.com/fusion/v2/game-samples/casual-mmo/server-plugin): how to get, install and run the plugin, and what it checks on the server
 
-Want to try it first? [Play it in your browser](https://photonengine.itch.io/fusion-casual-mmo).
+You can also [play it in your browser](https://photonengine.itch.io/fusion-casual-mmo) without downloading anything.
 
-New to Fusion? Start with the [Fusion Starter](https://doc.photonengine.com/fusion/v2/game-samples/fusion-starter/overview) or browse the other [Photon samples](https://www.photonengine.com/samples).
+If you are new to Fusion, the [Fusion Starter](https://doc.photonengine.com/fusion/v2/game-samples/fusion-starter/overview) is a better place to begin. You can find more samples on the [Photon samples](https://www.photonengine.com/samples) page.
