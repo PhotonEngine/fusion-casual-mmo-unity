@@ -1,0 +1,14 @@
+**/log
+**/Cache
+
+Fusion.Plugin.Custom/bin
+Fusion.Plugin.Custom/obj
+Fusion.Plugin.Custom.sln.DotSettings
+Fusion.Plugin.Custom.sln.DotSettings.user
+
+Fusion.Plugin.Types/bin
+Fusion.Plugin.Types/obj
+Fusion.Plugin.Types.sln.DotSettings
+Fusion.Plugin.Types.sln.DotSettings.user
+
+Photon.Server/Plugins/**
